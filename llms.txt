@@ -1,0 +1,30 @@
+# MemoVolt Product Guide
+
+> Independent, affiliate-funded information page about MemoVolt, a tablet dietary supplement marketed for memory and brain wellness. Not the manufacturer or seller. Facts checked 27 November 2026.
+
+## Key facts
+- Form: tablets; the official FAQ says one daily with food (the FAQ wording says capsule).
+- Supply: 30 tablets per bottle according to the bottle image, about 30 days per bottle.
+- Allergens: no allergen statement found on the official website.
+- No clinical trial of the finished product was found.
+- Ingredient amounts are not published on the sales page.
+- Listed ingredients: Saffron Extract (Crocus sativus L.); Fucoxanthin (Japanese Sea Kelp); Fucoidan (Japanese Sea Kelp); Oleuropein (Olive Leaf Extract); Berberine HCl; Ceylon Cinnamon Bark (Cinnamomum verum); Corosolic Acid (Banaba Leaf); Kudzu Flower Extract; Morosil (Sicilian Red Orange Extract); Xylitol
+- Package prices shown: 2 Bottles $79/bottle ($9.95 Shipping), 3 Bottles $69/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://memovolt-en.vercel.app/): overview and product information
+- [Ingredients](https://memovolt-en.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://memovolt-en.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://memovolt-en.vercel.app/#pricing): package options
+- [FAQ](https://memovolt-en.vercel.app/#faq): 10 questions
+- [Sources](https://memovolt-en.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://memovolt-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://memovolt-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://memovolt-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://memovolt-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://memovolt-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://memovolt-en.vercel.app/refund-policy/)
